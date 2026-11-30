@@ -26,12 +26,12 @@
 - Tech Stack: `Python` `Pandas` `AutoML` `Matplotlib`
 - [레포지트리](https://github.com/cromi0256/core/tree/main/Projects/[Project01]/[Project01]DaconCompetitionTop11)
 
-### [Project03v2](isops.onrender.com) : 해석 중심 ML 모델 원격 배포
+### [Project03v2](https://irisops.cloud.run/) : 해석 중심 ML 모델 원격 배포
 - Problem: iris 데이터셋을 활용하여 붓꽃의 품종을 예측
 - Approach: 단순 예측이 아닌 결과 해석, 이상치 여부 확인, SHAP 해석을 추가하여 투명한 설명
-- Contribution: 모델 설계, 모델 패키징, 컨테이너화, 원격배포
+- Contribution: 모델 설계, 모델 패키징, 컨테이너화, 서버리스 컴퓨팅
 - Result: 원격 웹 서비스를 구축; EBM 분류기 결과 설명, 이상치 탐지, SHAP값 이미지 출력
-- Tech Stack: `Python` `interpretml` `scikit-learn` `SHAP` `FastAPI` `streamlit` `Docker`
+- Tech Stack: `interpretml` `scikit-learn` `SHAP` `FastAPI` `streamlit` `Docker` `GCP`
 - [레포지트리](https://github.com/cromi0256/IrisOps)
 
 <!--
