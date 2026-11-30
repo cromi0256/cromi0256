@@ -27,6 +27,7 @@
 - [레포지트리](https://github.com/cromi0256/core/tree/main/Projects/[Project01]/[Project01]DaconCompetitionTop11)
 
 ### [Project03v2](https://irisops.cloud.run/) : 해석 중심 ML 모델 원격 배포
+- ❗서버리스 컴퓨팅으로 유휴 시 꺼져있어 접속 후 조금 기다리면 정상 작동함
 - Problem: iris 데이터셋을 활용하여 붓꽃의 품종을 예측
 - Approach: 단순 예측이 아닌 결과 해석, 이상치 여부 확인, SHAP 해석을 추가하여 투명한 설명
 - Contribution: 모델 설계, 모델 패키징, 컨테이너화, 서버리스 컴퓨팅
