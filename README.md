@@ -12,7 +12,7 @@
 
 ## 🎯 연구 및 기술적 관심분야
 - [MLOps](https://ml-ops.org/)
-- 컴퓨터 비전/자연어 분석
+- ML모델 해석 및 설명
 - AI 에이전트
 - 모델 평가 및 최적화
 
@@ -56,7 +56,7 @@
  ![Static Badge](https://img.shields.io/badge/Polars-%230075FF?logo=Polars&logoColor=ffffff)
  ![Static Badge](https://img.shields.io/badge/PostgreSQL-%234169E1?logo=PostgreSQL&logoColor=ffffff)
 * Serving/Backend:
- ![Static Badge](https://img.shields.io/badge/ONNX-%23005CED?logo=onnx&logoColor=ffffff)
+ ![Static Badge](https://img.shields.io/badge/FastAPI-%23009688?logo=FastAPI&logoColor=ffffff)
 * MLOps:
  ![Static Badge](https://img.shields.io/badge/Git-%23F03C2E?logo=git&logoColor=ffffff)
  ![Static Badge](https://img.shields.io/badge/MLflow-%237FC8FF?logo=mlflow&logoColor=ffffff)
